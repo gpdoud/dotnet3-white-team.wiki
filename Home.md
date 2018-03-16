@@ -1,8 +1,8 @@
 #Welcome to the dotnet3-white-team wiki!
-##Naming
+ ##Naming
 
-Responsibilities
+**Responsibilities**
 
-Cong: Order.class.ts
-Nate: Customer.class.ts
-Steven: Main.ts
+* Cong: Order.class.ts
+* Nate: Customer.class.ts
+* Steven: Main.ts
